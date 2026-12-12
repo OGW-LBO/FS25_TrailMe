@@ -1,11 +1,12 @@
-# Baut die ZIP und haengt sie an ein Release. Startet nur, wenn ein Tag "v<Version>"
-# gepusht wird. Der Text dazu steht in docs/releases/<Version>.md.
+# Baut die ZIP und haengt sie an ein Release mit dem Tag "v<Version>". Startet bei jedem
+# Push auf main, veroeffentlicht aber nur, wenn docs/releases/<Version>.md vorhanden ist
+# und es zu dieser Version noch kein Release gibt.
 name: Release
 
 on:
   push:
-    tags:
-      - "v*"
+    branches:
+      - main
 
 permissions:
   contents: write
@@ -17,24 +18,30 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Version pruefen
-        run: |
-          version=$(grep -oP '<version>\K[^<]+' modDesc.xml)
-          if [ "v${version}" != "${GITHUB_REF_NAME}" ]; then
-            echo "Tag ${GITHUB_REF_NAME} passt nicht zur Version ${version} in der modDesc.xml"
-            exit 1
-          fi
-          test -s "docs/releases/${version}.md"
-          echo "VERSION=${version}" >> "$GITHUB_ENV"
-
-      - name: ZIP bauen
-        run: python3 _build.py
-
-      - name: Release anlegen
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "${GITHUB_REF_NAME}" FS25_TrailMe.zip \
-            --verify-tag \
+          version=$(grep -oP '<version>\K[^<]+' modDesc.xml)
+          echo "VERSION=${version}" >> "$GITHUB_ENV"
+          if [ ! -s "docs/releases/${version}.md" ]; then
+            echo "Kein Release-Text fuer ${version}, nichts zu tun."
+          elif gh release view "v${version}" > /dev/null 2>&1; then
+            echo "Release v${version} gibt es schon, nichts zu tun."
+          else
+            echo "PUBLISH=1" >> "$GITHUB_ENV"
+          fi
+
+      - name: ZIP bauen
+        if: env.PUBLISH == '1'
+        run: python3 _build.py
+
+      - name: Release anlegen
+        if: env.PUBLISH == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "v${VERSION}" FS25_TrailMe.zip \
+            --target "${GITHUB_SHA}" \
             --latest \
             --title "Spurfolger ${VERSION}" \
             --notes-file "docs/releases/${VERSION}.md"
