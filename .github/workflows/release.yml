@@ -1,0 +1,40 @@
+# Baut die ZIP und haengt sie an ein Release. Startet nur, wenn ein Tag "v<Version>"
+# gepusht wird. Der Text dazu steht in docs/releases/<Version>.md.
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Version pruefen
+        run: |
+          version=$(grep -oP '<version>\K[^<]+' modDesc.xml)
+          if [ "v${version}" != "${GITHUB_REF_NAME}" ]; then
+            echo "Tag ${GITHUB_REF_NAME} passt nicht zur Version ${version} in der modDesc.xml"
+            exit 1
+          fi
+          test -s "docs/releases/${version}.md"
+          echo "VERSION=${version}" >> "$GITHUB_ENV"
+
+      - name: ZIP bauen
+        run: python3 _build.py
+
+      - name: Release anlegen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "${GITHUB_REF_NAME}" FS25_TrailMe.zip \
+            --verify-tag \
+            --latest \
+            --title "Spurfolger ${VERSION}" \
+            --notes-file "docs/releases/${VERSION}.md"
