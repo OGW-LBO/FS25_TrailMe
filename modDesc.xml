@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
-<modDesc descVersion="116" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://validation.gdn.giants-software.com/xml/fs25/modDesc.xsd">
+<modDesc descVersion="117" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://validation.gdn.giants-software.com/xml/fs25/modDesc.xsd">
     <author>OGW</author>
-    <version>1.1.0.0</version>
+    <version>2.0.0.1</version>
 
     <title>
         <de>Spurfolger</de>
@@ -29,21 +29,41 @@ Zur Tastenbelegung: STRG + H und STRG + SHIFT + H sind nur die Vorgabe. Nutzt ei
 
 Das Gespann bleibt, wie du es vorbereitet hast. Anbaugeräte und Anhänger werden weder abgehängt noch eingeklappt oder angehoben - der Folger zieht sein komplettes Gespann mit. Für den Abstand wird die tatsächliche Länge beider Gespanne mitgerechnet, der eingestellte Wert ist also die Lücke zwischen dem Heck vor dir und der Front dahinter. Bei einem langen Häcksler oder Anhängerzug macht das mehrere Meter aus.
 
-Das Fahrzeug fährt nicht auf Luftlinie, sondern auf deiner Spur: Es merkt sich deinen Weg und fährt ihn nach. Dadurch schneidet es keine Kurven durch Zäune oder Gebäude und fährt in der Feldeinfahrt dieselbe Linie wie du. Bleibst du stehen, bleibt es auch stehen. Gelenkt wird über dieselbe Spielfunktion, mit der auch die Helfer des Spiels fahren, deshalb nimmt es in engen Kurven von selbst Gas weg.
+Das Fahrzeug fährt nicht auf Luftlinie, sondern auf deiner Spur: Es merkt sich deinen Weg und fährt ihn nach. Dadurch schneidet es keine Kurven durch Zäune oder Gebäude und fährt in der Feldeinfahrt dieselbe Linie wie du. Bleibst du stehen, bleibt es auch stehen. Vor engen Kurven nimmt es rechtzeitig Gas weg. Rangierst du zurück, wartet es und fährt danach nur den Weg, den du am Ende wirklich genommen hast.
+
+Steht ein Spieler oder ein fremdes Fahrzeug auf seinem Weg, bremst es und wartet, bis der Weg frei ist. Das lässt sich im Menü abschalten. Bäume und Gebäude erkennt es nicht - dafür fährt es ja deine Spur.
 
 Einem Spieler zu Fuß folgt bewusst nichts - die Funktion lässt sich nur am Steuer auslösen.
 
 Licht und Rundumleuchte macht der Folger an, wenn du deine anmachst - schaltest du für die Straße ein, leuchtet die ganze Reihe. Welche Scheinwerfer das sind, entscheidet das Fahrzeug selbst, genau wie bei den Helfern des Spiels. Wer es lieber an der Uhrzeit hat, stellt das Licht im Menü auf "bei Dunkelheit".
 
-Eingestellt wird im Spielmenü unter Einstellungen - Allgemein, ganz unten im Abschnitt "Spurfolger": Abstand, Höchstgeschwindigkeit, Reichweite, Suchradius, Fahrzeuge je Reihe, Zeit bis zum Aufgeben, Wartezeit, Licht und Rundumleuchte. Im Multiplayer gelten die Werte für den ganzen Server; ändern darf sie dort nur, wer als Administrator angemeldet ist, bei allen anderen stehen die Zeilen grau. Dieselben Werte liegen weiterhin in "modSettings/FS25_TrailMe/settings.xml" und lassen sich über die Konsole setzen: "fmInfo" zeigt alle, "fmSet <name> <wert>" ändert einen, "fmStopp" hält alles an.
+Eingestellt wird im Spielmenü unter Einstellungen - Allgemein, ganz unten im Abschnitt "Spurfolger": Abstand, Höchstgeschwindigkeit, Bremsen vor Hindernissen, Reichweite, Suchradius, Fahrzeuge je Reihe, Zeit bis zum Aufgeben, Wartezeit, Licht und Rundumleuchte. Im Multiplayer gelten die Werte für den ganzen Server; ändern darf sie dort nur, wer als Administrator angemeldet ist, bei allen anderen stehen die Zeilen grau. Dieselben Werte liegen weiterhin in "modSettings/FS25_TrailMe/settings.xml" und lassen sich über die Konsole setzen: "fmInfo" zeigt alle, "fmSet <name> <wert>" ändert einen, "fmStopp" hält alles an.
 
-Multiplayer: Gefahren wird auf dem Server, alle Mitspieler sehen dasselbe. Jeder Spieler kann nur Fahrzeuge losschicken, auf die seine Farm Zugriff hat. Mit STRG + J gibst du deine ganze Reihe an einen Mitspieler ab, neben dem du stehst - praktisch, wenn er weiterfährt und du etwas anderes machst. Steigst du zwischendurch aus - Tor öffnen, tanken, kurz etwas anderes machen -, bleibt die Reihe stehen und wartet auf dich. Aufgelöst wird sie erst, wenn der Fahrer das Spiel verlassen hat. Serverbetreiber und Administratoren können mit dem Konsolenbefehl "fmStopp" alle Reihen auf einmal auflösen.
+Multiplayer: Gefahren wird auf dem Server, alle Mitspieler sehen dasselbe. Jeder Spieler kann nur Fahrzeuge losschicken, auf die seine Farm Zugriff hat. Mit STRG + J gibst du deine ganze Reihe an einen Mitspieler ab, neben dem du stehst - praktisch, wenn er weiterfährt und du etwas anderes machst. Folgt ihm schon jemand, hängen sich deine Fahrzeuge hinten an, solange die eingestellte Länge der Reihe reicht. Steigst du zwischendurch aus - Tor öffnen, tanken, kurz etwas anderes machen -, bleibt die Reihe stehen und wartet auf dich. Aufgelöst wird sie erst, wenn der Fahrer das Spiel verlassen hat. Serverbetreiber und Administratoren können mit dem Konsolenbefehl "fmStopp" alle Reihen auf einmal auflösen.
 
 Hinweis: Es wird nur vorwärts gefahren und es findet keine Wegsuche statt - in sehr engen Hofeinfahrten kann ein Gespann hängen bleiben. Die Mod meldet sich, bevor etwas abreißt: wenn ein Folger nicht weiterkommt, wenn ihm der Sprit ausgeht, und wenn du ihm davonfährst. In den ersten beiden Fällen geht zusätzlich seine Rundumleuchte an, damit du siehst, welches Fahrzeug es ist. Wie lange er feststecken darf, bevor die Mod aufgibt, stellst du im Menü ein.
 
 Wer mein Coworker HUD nutzt, sieht dort nebenbei, welches Fahrzeug gerade wem folgt. Nötig ist es nicht - die beiden Mods kennen sich nur, wenn ohnehin beide geladen sind.
 
-Script-Mod, daher nur für PC und Mac.]]></de>
+Script-Mod, daher nur für PC und Mac.
+
+Changelog 2.0.0.1:
+- Nach der Anmeldung als Admin lassen sich die Einstellungen sofort ändern
+
+Changelog 2.0.0.0:
+- Die Spur wird alle 50 cm aufgezeichnet, Kurven werden sauberer nachgefahren
+- Vorausschau und Abstand richten sich nach dem Tempo, vor Kurven wird gebremst
+- Folger bremsen vor Spielern und fremden Fahrzeugen
+- Beim Zurücksetzen des vorderen Fahrzeugs wird der überflüssige Weg verworfen
+- Übergabe an einen Mitspieler, dem schon jemand folgt, hängt die Reihe hinten an
+- Der Server prüft jede Anfrage und nennt den Grund, wenn etwas nicht geht
+- Licht, Rundumleuchte und Tempomat stehen nach dem Folgen wieder wie vorher
+- Wird ein Fahrzeug der Reihe verkauft, rücken die anderen auf
+- Die Einstellungen liegen jetzt sicher im eigenen Ordner der Mod, bitte einmal im Menü prüfen
+- Die Tastenvorgabe steht jetzt in der Form, die das Spiel erwartet
+- Im Multiplayer brauchen Server und alle Mitspieler diese Version
+
+Aktuelle Fassung und Fehlermeldungen: github.com/OGW-LBO/FS25_TrailMe]]></de>
         <en><![CDATA[This mod came out of a practical need in our own team. We wanted to take a second vehicle along to the field, nothing more - and for that, AutoDrive was more than we needed. Laying out a route network, maintaining it and keeping it in your head pays off if you make full use of it; for "just drive behind me" it is a big apparatus. So this mod does that one thing, and nothing else.
 
 To be clear from the start: it is NOT a replacement for AutoDrive. There are no saved routes, no route planning, no driving to the farm and back on its own, no loading or unloading, no jobs. Nothing moves without you - you are at the wheel, the rest falls in behind. If you need autonomous workflows, AutoDrive is the right place and you are better off there.
@@ -63,21 +83,41 @@ On the key bindings: CTRL + H and CTRL + SHIFT + H are only the default. If anot
 
 The combination stays exactly as you prepared it. Implements and trailers are never detached, folded or raised - the follower pulls its whole combination along. The actual length of both combinations is taken into account for the distance, so the configured value is the gap between the rear end in front of you and the front end behind. On a long forage harvester or a trailer train that makes several metres of difference.
 
-The vehicle does not take the direct line, it follows your track: it records your path and drives along it. That way it does not cut corners through fences or buildings and takes the same line into the field entrance as you did. When you stop, it stops. Steering uses the same game function the hired workers drive with, so it eases off the throttle in tight corners by itself.
+The vehicle does not take the direct line, it follows your track: it records your path and drives along it. That way it does not cut corners through fences or buildings and takes the same line into the field entrance as you did. When you stop, it stops. It slows down in good time before tight corners. When you shunt backwards it waits and afterwards only takes the way you really took in the end.
+
+If a player or another vehicle is in its way, it brakes and waits until the way is clear. This can be turned off in the menu. It does not recognise trees and buildings - that is what driving along your track is for.
 
 Nothing follows a player on foot by design - the function can only be triggered from behind the wheel.
 
 A follower switches its lights and beacon on when you switch on yours - turn them on for the road and the whole line lights up. Which headlights those are is up to the vehicle, just as with the game's own helpers. If you prefer it tied to the clock, set the lights to "when dark" in the menu.
 
-Everything is set in the game menu under Settings - General, at the bottom in the "Trail Me" section: distance, top speed, range, search radius, vehicles per line, time before giving up, waiting time, lights and beacon. In multiplayer the values apply to the whole server; only a player logged in as administrator may change them, for everyone else those rows stay greyed out. The same values still live in "modSettings/FS25_TrailMe/settings.xml" and can be set from the console: "fmInfo" lists all of them, "fmSet <name> <value>" changes one, "fmStopp" stops everything.
+Everything is set in the game menu under Settings - General, at the bottom in the "Trail Me" section: distance, top speed, braking for obstacles, range, search radius, vehicles per line, time before giving up, waiting time, lights and beacon. In multiplayer the values apply to the whole server; only a player logged in as administrator may change them, for everyone else those rows stay greyed out. The same values still live in "modSettings/FS25_TrailMe/settings.xml" and can be set from the console: "fmInfo" lists all of them, "fmSet <name> <value>" changes one, "fmStopp" stops everything.
 
-Multiplayer: driving happens on the server, everyone sees the same thing. A player can only send out vehicles their farm has access to. CTRL + J hands your whole line over to another player you are standing next to - handy when they carry on and you do something else. If you get out for a moment - opening a gate, refuelling, doing something else - the line stays put and waits for you. It only breaks up once the driver has left the game. Server owners and admins can dissolve every line at once with the console command "fmStopp".
+Multiplayer: driving happens on the server, everyone sees the same thing. A player can only send out vehicles their farm has access to. CTRL + J hands your whole line over to another player you are standing next to - handy when they carry on and you do something else. If they already have followers, your vehicles join the back as long as the configured length of the line allows it. If you get out for a moment - opening a gate, refuelling, doing something else - the line stays put and waits for you. It only breaks up once the driver has left the game. Server owners and admins can dissolve every line at once with the console command "fmStopp".
 
 Note: the vehicle only drives forwards and there is no path finding - in very tight farm entrances a combination may get stuck. The mod speaks up before anything breaks: when a follower cannot get through, when it is running out of fuel, and when you are pulling away from it. In the first two cases its beacon comes on as well, so you can see which vehicle it is. How long it may stay stuck before the mod gives up is set in the menu.
 
 If you also run my Coworker HUD, it shows there which vehicle is currently following whom. It is not required - the two mods only notice each other when both happen to be loaded.
 
-Script mod, therefore PC and Mac only.]]></en>
+Script mod, therefore PC and Mac only.
+
+Changelog 2.0.0.1:
+- Settings unlock as soon as you log in as admin
+
+Changelog 2.0.0.0:
+- The track is recorded every 50 cm, corners are followed more precisely
+- Look ahead and distance depend on the speed, followers brake before corners
+- Followers brake for players and other vehicles
+- When the vehicle in front reverses, the part of the track it no longer needs is dropped
+- Handing over to a player who already has followers adds the line at the back
+- The server checks every request and tells you the reason if something is not possible
+- Lights, beacon and cruise control are back to what they were once following ends
+- If a vehicle of the line is sold, the others close up
+- The settings are now reliably kept in the folder of this mod, please check them once in the menu
+- The default keys are now given in the form the game expects
+- In multiplayer the server and all players need this version
+
+Latest version and bug reports: github.com/OGW-LBO/FS25_TrailMe]]></en>
         <fr><![CDATA[Ce mod est né d'un besoin concret au sein de notre équipe. Nous voulions emmener un deuxième véhicule au champ, rien de plus - et pour cela, AutoDrive nous paraissait démesuré. Créer un réseau d'itinéraires, l'entretenir et le garder en tête vaut la peine quand on l'exploite à fond ; pour « suis-moi, tout simplement », c'est une grosse machinerie. Ce mod fait donc cette seule chose, et rien d'autre.
 
 Que ce soit clair dès le départ : ce n'est PAS un remplacement d'AutoDrive. Pas d'itinéraires enregistrés, pas de planification de trajet, aucun déplacement autonome vers la ferme et retour, ni chargement ni déchargement, pas de missions. Rien ne roule sans vous - vous êtes au volant, le reste se met en file. Si vous avez besoin de processus autonomes, AutoDrive est le bon choix et vous y serez mieux.
@@ -97,21 +137,41 @@ Fonctionnement :
 
 L'attelage reste tel que vous l'avez préparé. Les outils et les remorques ne sont ni dételés, ni repliés, ni relevés - le suiveur emmène tout son attelage. La longueur réelle des deux attelages est prise en compte pour la distance : la valeur réglée correspond donc à l'espace entre l'arrière devant vous et l'avant derrière. Sur une ensileuse longue ou un train de remorques, cela représente plusieurs mètres.
 
-Le véhicule ne coupe pas à travers champs : il enregistre votre trajet et le refait. Il ne traverse donc ni clôtures ni bâtiments et prend la même ligne que vous à l'entrée du champ. Quand vous vous arrêtez, il s'arrête aussi. La direction utilise la même fonction du jeu que les ouvriers, il lève donc le pied de lui-même dans les virages serrés.
+Le véhicule ne coupe pas à travers champs : il enregistre votre trajet et le refait. Il ne traverse donc ni clôtures ni bâtiments et prend la même ligne que vous à l'entrée du champ. Quand vous vous arrêtez, il s'arrête aussi. Il ralentit à temps avant les virages serrés. Lorsque vous manœuvrez en marche arrière, il attend, puis ne suit que le trajet que vous avez finalement pris.
+
+Si un joueur ou un autre véhicule se trouve sur son chemin, il freine et attend que la voie soit libre. Cela se désactive dans le menu. Il ne reconnaît ni arbres ni bâtiments - c'est pour cela qu'il suit votre trace.
 
 Rien ne suit un joueur à pied, c'est voulu : la fonction ne se déclenche qu'au volant.
 
 Le suiveur allume ses feux et son gyrophare quand vous allumez les vôtres - allumez-les pour la route et toute la file s'éclaire. Quels phares exactement, c'est le véhicule qui le décide, comme pour les aides du jeu. Si vous préférez vous fier à l'heure, réglez l'éclairage sur « à la tombée du jour » dans le menu.
 
-Tout se règle dans le menu du jeu, sous Réglages - Général, en bas dans la section "Sur ma trace" : distance, vitesse maximale, portée, rayon de recherche, véhicules par file, délai avant abandon, temps d'attente, éclairage et gyrophare. En multijoueur les valeurs valent pour tout le serveur ; seul un joueur connecté comme administrateur peut les modifier, pour les autres ces lignes restent grisées. Les mêmes valeurs figurent toujours dans "modSettings/FS25_TrailMe/settings.xml" et se définissent depuis la console : "fmInfo" les affiche toutes, "fmSet <nom> <valeur>" en modifie une, "fmStopp" arrête tout.
+Tout se règle dans le menu du jeu, sous Réglages - Général, en bas dans la section "Sur ma trace" : distance, vitesse maximale, freinage devant les obstacles, portée, rayon de recherche, véhicules par file, délai avant abandon, temps d'attente, éclairage et gyrophare. En multijoueur les valeurs valent pour tout le serveur ; seul un joueur connecté comme administrateur peut les modifier, pour les autres ces lignes restent grisées. Les mêmes valeurs figurent toujours dans "modSettings/FS25_TrailMe/settings.xml" et se définissent depuis la console : "fmInfo" les affiche toutes, "fmSet <nom> <valeur>" en modifie une, "fmStopp" arrête tout.
 
-Multijoueur : la conduite est calculée sur le serveur, tous les joueurs voient la même chose. Chaque joueur ne peut envoyer que les véhicules auxquels sa ferme a accès. CTRL + J transmet toute votre file à un joueur voisin - pratique lorsqu'il poursuit la route et que vous faites autre chose. Si vous descendez un instant - ouvrir un portail, faire le plein, faire autre chose -, la file reste en place et vous attend. Elle ne se défait que lorsque le conducteur a quitté la partie. Les administrateurs peuvent dissoudre toutes les files d'un coup avec la commande "fmStopp".
+Multijoueur : la conduite est calculée sur le serveur, tous les joueurs voient la même chose. Chaque joueur ne peut envoyer que les véhicules auxquels sa ferme a accès. CTRL + J transmet toute votre file à un joueur voisin - pratique lorsqu'il poursuit la route et que vous faites autre chose. S'il a déjà des suiveurs, vos véhicules se placent derrière eux tant que la longueur réglée de la file le permet. Si vous descendez un instant - ouvrir un portail, faire le plein, faire autre chose -, la file reste en place et vous attend. Elle ne se défait que lorsque le conducteur a quitté la partie. Les administrateurs peuvent dissoudre toutes les files d'un coup avec la commande "fmStopp".
 
 Remarque : le véhicule roule uniquement en marche avant et ne calcule pas d'itinéraire - dans une entrée de ferme très étroite, un attelage peut rester bloqué. Le mod vous prévient avant toute rupture : quand un suiveur n'avance plus, quand il manque de carburant et quand vous le distancez. Dans les deux premiers cas son gyrophare s'allume aussi, pour repérer le véhicule concerné. La durée de blocage tolérée avant abandon se règle dans le menu.
 
 Si vous utilisez aussi mon Coworker HUD, il indique au passage quel véhicule suit qui. Ce n'est pas obligatoire : les deux mods ne se reconnaissent que si les deux sont chargés.
 
-Mod de script, donc uniquement pour PC et Mac.]]></fr>
+Mod de script, donc uniquement pour PC et Mac.
+
+Changelog 2.0.0.1 :
+- Les réglages se déverrouillent dès la connexion en tant qu'administrateur
+
+Changelog 2.0.0.0 :
+- Le trajet est enregistré tous les 50 cm, les virages sont suivis plus précisément
+- L'anticipation et la distance dépendent de la vitesse, les suiveurs freinent avant les virages
+- Les suiveurs freinent devant les joueurs et les autres véhicules
+- Quand le véhicule de tête recule, la partie inutile du trajet est abandonnée
+- La transmission à un joueur qui a déjà des suiveurs ajoute la file à l'arrière
+- Le serveur vérifie chaque demande et indique la raison d'un refus
+- Feux, gyrophare et régulateur reprennent leur état d'origine à la fin du suivi
+- Si un véhicule de la file est vendu, les autres comblent le vide
+- Les réglages sont désormais conservés dans le dossier de ce mod, vérifiez-les une fois dans le menu
+- Les touches par défaut sont désormais indiquées sous la forme attendue par le jeu
+- En multijoueur, le serveur et tous les joueurs ont besoin de cette version
+
+Dernière version et signalement de bugs : github.com/OGW-LBO/FS25_TrailMe]]></fr>
     </description>
 
     <iconFilename>icon_TrailMe.dds</iconFilename>
@@ -119,15 +179,29 @@ Mod de script, donc uniquement pour PC et Mac.]]></fr>
     <multiplayer supported="true"/>
 
     <extraSourceFiles>
-        <sourceFile filename="FolgeMirMain.lua"/>
-        <sourceFile filename="FolgeMirEvent.lua"/>
-        <sourceFile filename="FolgeMirMeldungEvent.lua"/>
-        <sourceFile filename="FolgeMirSettingsEvent.lua"/>
-        <sourceFile filename="FolgeMirMenu.lua"/>
+        <sourceFile filename="scripts/vehicle/Trail.lua"/>
+        <sourceFile filename="scripts/vehicle/Combination.lua"/>
+        <sourceFile filename="scripts/vehicle/ObstacleSensor.lua"/>
+        <sourceFile filename="scripts/vehicle/FollowLights.lua"/>
+        <sourceFile filename="scripts/vehicle/FollowSpeed.lua"/>
+        <sourceFile filename="scripts/vehicle/FollowDriver.lua"/>
+        <sourceFile filename="scripts/settings/TrailMeSettings.lua"/>
+        <sourceFile filename="scripts/settings/TrailMeConsole.lua"/>
+        <sourceFile filename="scripts/events/TrailMeSettingsEvent.lua"/>
+        <sourceFile filename="scripts/events/TrailMeStateEvent.lua"/>
+        <sourceFile filename="scripts/events/TrailMeRequestEvent.lua"/>
+        <sourceFile filename="scripts/events/TrailMeMessageEvent.lua"/>
+        <sourceFile filename="scripts/follow/FollowerChain.lua"/>
+        <sourceFile filename="scripts/follow/FollowMessages.lua"/>
+        <sourceFile filename="scripts/follow/FollowServer.lua"/>
+        <sourceFile filename="scripts/follow/FollowControls.lua"/>
+        <sourceFile filename="scripts/gui/SettingsRows.lua"/>
+        <sourceFile filename="scripts/gui/FollowHud.lua"/>
+        <sourceFile filename="scripts/TrailMe.lua"/>
     </extraSourceFiles>
 
     <specializations>
-        <specialization name="folgeMir" className="FolgeMirVehicle" filename="FolgeMirVehicle.lua"/>
+        <specialization name="trailMe" className="TrailMeVehicle" filename="scripts/vehicle/TrailMeVehicle.lua"/>
     </specializations>
 
     <actions>
@@ -136,39 +210,39 @@ Mod de script, donc uniquement pour PC et Mac.]]></fr>
         <action name="FOLGEMIR_STOPP"/>
     </actions>
 
-    <actionBindings>
-        <action name="FOLGEMIR_TOGGLE">
+    <inputBinding>
+        <actionBinding action="FOLGEMIR_TOGGLE">
             <binding device="KB_MOUSE_DEFAULT" input="KEY_lctrl KEY_h"/>
-        </action>
-        <action name="FOLGEMIR_UEBERGABE">
+        </actionBinding>
+        <actionBinding action="FOLGEMIR_UEBERGABE">
             <binding device="KB_MOUSE_DEFAULT" input="KEY_lctrl KEY_j"/>
-        </action>
-        <action name="FOLGEMIR_STOPP">
+        </actionBinding>
+        <actionBinding action="FOLGEMIR_STOPP">
             <binding device="KB_MOUSE_DEFAULT" input="KEY_lshift KEY_lctrl KEY_h"/>
-        </action>
-    </actionBindings>
+        </actionBinding>
+    </inputBinding>
 
     <helpLines>
-        <category title="$l10n_fm_help_category">
-            <page id="folgeMirHelp" title="$l10n_fm_help_pageTitle" iconSliceId="misc_loadingMachines">
+        <category title="$l10n_trailMe_help_category">
+            <page id="trailMeHelp" title="$l10n_trailMe_help_pageTitle" iconSliceId="misc_loadingMachines">
                 <paragraph>
-                    <text text="$l10n_fm_help_intro"/>
+                    <text text="$l10n_trailMe_help_intro"/>
                 </paragraph>
                 <paragraph>
-                    <title text="$l10n_fm_help_keysTitle"/>
-                    <text text="$l10n_fm_help_keys"/>
+                    <title text="$l10n_trailMe_help_keysTitle"/>
+                    <text text="$l10n_trailMe_help_keys"/>
                 </paragraph>
                 <paragraph>
-                    <title text="$l10n_fm_help_rigTitle"/>
-                    <text text="$l10n_fm_help_rig"/>
+                    <title text="$l10n_trailMe_help_rigTitle"/>
+                    <text text="$l10n_trailMe_help_rig"/>
                 </paragraph>
                 <paragraph>
-                    <title text="$l10n_fm_help_driveTitle"/>
-                    <text text="$l10n_fm_help_drive"/>
+                    <title text="$l10n_trailMe_help_driveTitle"/>
+                    <text text="$l10n_trailMe_help_drive"/>
                 </paragraph>
                 <paragraph>
-                    <title text="$l10n_fm_help_configTitle"/>
-                    <text text="$l10n_fm_help_config"/>
+                    <title text="$l10n_trailMe_help_configTitle"/>
+                    <text text="$l10n_trailMe_help_config"/>
                 </paragraph>
             </page>
         </category>
@@ -191,341 +265,381 @@ Mod de script, donc uniquement pour PC et Mac.]]></fr>
             <fr>Sur ma trace : tout arrêter</fr>
         </text>
 
-        <text name="fm_endeLeer">
+        <text name="trailMe_msg_endDriverGone">
             <de>Fahrer ist nicht mehr im Spiel - Folgen beendet.</de>
             <en>The driver has left the game - following stopped.</en>
             <fr>Le conducteur a quitté la partie - suivi arrêté.</fr>
         </text>
-        <text name="fm_zuViele">
+        <text name="trailMe_msg_lineFull">
             <de>Mehr Fahrzeuge nimmt die Reihe nicht auf.</de>
             <en>The line will not take any more vehicles.</en>
             <fr>La file ne peut pas accueillir plus de véhicules.</fr>
         </text>
-        <text name="fm_keinMitspieler">
+        <text name="trailMe_msg_noPlayerNearby">
             <de>Kein Mitspieler in der Nähe, dem du die Reihe geben könntest.</de>
             <en>No other player nearby to hand the line over to.</en>
             <fr>Aucun autre joueur à proximité pour reprendre la file.</fr>
         </text>
-        <text name="fm_uebergeben">
-            <de>Reihe übergeben an:</de>
-            <en>Line handed over to:</en>
-            <fr>File transmise à :</fr>
+        <text name="trailMe_msg_handedOver">
+            <de>Reihe übergeben</de>
+            <en>Line handed over</en>
+            <fr>File transmise</fr>
         </text>
-        <text name="fm_uebergebenOhne">
-            <de>Reihe übergeben.</de>
-            <en>Line handed over.</en>
-            <fr>File transmise.</fr>
-        </text>
-        <text name="fm_bekommen">
+        <text name="trailMe_msg_received">
             <de>Dir folgt jetzt ein weiteres Fahrzeug.</de>
             <en>Another vehicle is following you now.</en>
             <fr>Un véhicule de plus vous suit désormais.</fr>
         </text>
-        <text name="fm_startKette">
+        <text name="trailMe_msg_joined">
             <de>Fahrzeug hängt sich hinten an.</de>
             <en>Vehicle joins the back of the line.</en>
             <fr>Le véhicule se place en fin de file.</fr>
         </text>
-        <text name="fm_start">
+        <text name="trailMe_msg_started">
             <de>Fahrzeug folgt dir jetzt.</de>
             <en>The vehicle is following you now.</en>
             <fr>Le véhicule vous suit à présent.</fr>
         </text>
-        <text name="fm_stopp">
+        <text name="trailMe_msg_stopped">
             <de>Fahrzeug folgt dir nicht mehr.</de>
             <en>The vehicle stopped following you.</en>
             <fr>Le véhicule ne vous suit plus.</fr>
         </text>
-        <text name="fm_keins">
+        <text name="trailMe_msg_noneNearby">
             <de>Kein passendes Fahrzeug in der Nähe.</de>
             <en>No suitable vehicle nearby.</en>
             <fr>Aucun véhicule approprié à proximité.</fr>
         </text>
-        <text name="fm_nurImFahrzeug">
+        <text name="trailMe_msg_onlyInVehicle">
             <de>Dazu musst du selbst in einem Fahrzeug sitzen.</de>
             <en>You need to be in a vehicle yourself for this.</en>
             <fr>Vous devez être vous-même dans un véhicule.</fr>
         </text>
-        <text name="fm_alleStopp">
+        <text name="trailMe_msg_allStopped">
             <de>Alle Fahrzeuge angehalten.</de>
             <en>All vehicles stopped.</en>
             <fr>Tous les véhicules sont arrêtés.</fr>
         </text>
-        <text name="fm_keineFolger">
+        <text name="trailMe_msg_noFollowers">
             <de>Dir folgt gerade kein Fahrzeug.</de>
             <en>No vehicle is following you.</en>
             <fr>Aucun véhicule ne vous suit actuellement.</fr>
         </text>
-        <text name="fm_hud">
+        <text name="trailMe_hud_several">
             <de>Folgen dir:</de>
             <en>Following you:</en>
             <fr>Vous suivent :</fr>
         </text>
-        <text name="fm_hudEiner">
+        <text name="trailMe_hud_single">
             <de>Folgt dir:</de>
             <en>Following you:</en>
             <fr>Vous suit :</fr>
         </text>
 
-        <text name="fm_endeZielWeg">
+        <text name="trailMe_msg_endLeaderGone">
             <de>Vorderes Fahrzeug nicht mehr vorhanden - Folgen beendet.</de>
             <en>The vehicle in front is gone - following ended.</en>
             <fr>Le véhicule de tête a disparu - suivi terminé.</fr>
         </text>
-        <text name="fm_endeBesetzt">
+        <text name="trailMe_msg_endEntered">
             <de>Fahrzeug wurde bestiegen - Folgen beendet.</de>
             <en>Vehicle was entered - following ended.</en>
             <fr>Quelqu'un est monté dans le véhicule - suivi terminé.</fr>
         </text>
-        <text name="fm_endeMotor">
+        <text name="trailMe_msg_endEngine">
             <de>Motor kann nicht laufen - Folgen beendet.</de>
             <en>Engine cannot run - following ended.</en>
             <fr>Le moteur ne peut pas tourner - suivi terminé.</fr>
         </text>
-        <text name="fm_endeZuWeit">
+        <text name="trailMe_msg_endTooFar">
             <de>Zu weit entfernt - Folgen beendet.</de>
             <en>Too far away - following ended.</en>
             <fr>Trop éloigné - suivi terminé.</fr>
         </text>
-        <text name="fm_endeFest">
+        <text name="trailMe_msg_endStuck">
             <de>Fahrzeug steckt fest - Folgen beendet.</de>
             <en>Vehicle is stuck - following ended.</en>
             <fr>Le véhicule est bloqué - suivi terminé.</fr>
         </text>
 
-        <text name="fm_help_category">
+        <text name="trailMe_help_category">
             <de>Spurfolger</de>
             <en>Trail Me</en>
             <fr>Sur Ma Trace</fr>
         </text>
-        <text name="fm_help_pageTitle">
+        <text name="trailMe_help_pageTitle">
             <de>Fahrzeug folgen lassen</de>
             <en>Making a vehicle follow you</en>
             <fr>Faire suivre un véhicule</fr>
         </text>
-        <text name="fm_help_intro">
+        <text name="trailMe_help_intro">
             <de>Ein Fahrzeug fährt deinem Fahrzeug automatisch hinterher. Im Multiplayer sehen alle Mitspieler dasselbe, gefahren wird auf dem Server.</de>
             <en>A vehicle drives behind your own vehicle automatically. In multiplayer everyone sees the same thing, the driving happens on the server.</en>
             <fr>Un véhicule suit automatiquement le vôtre. En multijoueur, tous voient la même chose, la conduite est calculée sur le serveur.</fr>
         </text>
-        <text name="fm_help_keysTitle">
+        <text name="trailMe_help_keysTitle">
             <de>Bedienung</de>
             <en>Controls</en>
             <fr>Commandes</fr>
         </text>
-        <text name="fm_help_keys">
-            <de>Du sitzt selbst am Steuer und fährst an das Fahrzeug heran, das folgen soll. STRG + H schickt es los. Jedes weitere Fahrzeug hängt sich hinten an die Reihe und folgt dem Fahrzeug davor. Steht keines mehr frei in der Nähe, hält derselbe Tastendruck den nächsten Folger an. STRG + SHIFT + H hält alle an. STRG + J gibt die ganze Reihe an einen Mitspieler ab, neben dem du stehst - ab dann fährt sie hinter ihm her. Steigst du in ein folgendes Fahrzeug ein, fährst du wieder selbst. Zu Fuß lässt sich die Funktion nicht auslösen. STRG + H und STRG + SHIFT + H sind nur die Vorgabe: bei einer Doppelbelegung oder wenn nichts passiert, die Tasten in den Einstellungen unter Tastenbelegung beim Eintrag Spurfolger neu vergeben.</de>
-            <en>You are behind the wheel yourself and pull up next to the vehicle that should follow. CTRL + H sends it off. Every additional vehicle joins the back of the line and follows the one in front of it. If none is free nearby, the same key stops the nearest follower. CTRL + SHIFT + H stops all of them. CTRL + J hands the whole line over to another player you are standing next to, and it follows them from then on. Entering a following vehicle hands control back to you. The function cannot be triggered on foot. CTRL + H and CTRL + SHIFT + H are only the default: in case of a conflict, or if nothing happens, reassign the keys under Settings, Controls at the entry Trail Me.</en>
-            <fr>Vous êtes au volant et vous approchez du véhicule qui doit suivre. CTRL + H le met en route. Chaque véhicule supplémentaire se place en fin de file et suit celui qui le précède. Si aucun n'est libre à proximité, la même touche arrête le suiveur le plus proche. CTRL + MAJ + H les arrête tous. CTRL + J transmet toute la file à un joueur à côté duquel vous vous trouvez : elle le suit ensuite. En montant dans un véhicule qui suit, vous reprenez les commandes. À pied, la fonction ne se déclenche pas. CTRL + H et CTRL + MAJ + H ne sont que les valeurs par défaut : en cas de conflit, ou si rien ne se passe, réattribuez les touches dans Paramètres, Commandes, entrée Sur ma trace.</fr>
+        <text name="trailMe_help_keys">
+            <de>Du sitzt selbst am Steuer und fährst an das Fahrzeug heran, das folgen soll. STRG + H schickt es los. Jedes weitere Fahrzeug hängt sich hinten an die Reihe und folgt dem Fahrzeug davor. Steht keines mehr frei in der Nähe, hält derselbe Tastendruck den nächsten Folger an. STRG + SHIFT + H hält alle an. STRG + J gibt die ganze Reihe an einen Mitspieler ab, neben dem du stehst - ab dann fährt sie hinter ihm her. Folgt ihm schon jemand, hängt sie sich hinten an, solange die Reihe dadurch nicht zu lang wird. Steigst du in ein folgendes Fahrzeug ein, fährst du wieder selbst. Zu Fuß lässt sich die Funktion nicht auslösen. STRG + H und STRG + SHIFT + H sind nur die Vorgabe: bei einer Doppelbelegung oder wenn nichts passiert, die Tasten in den Einstellungen unter Tastenbelegung beim Eintrag Spurfolger neu vergeben.</de>
+            <en>You are behind the wheel yourself and pull up next to the vehicle that should follow. CTRL + H sends it off. Every additional vehicle joins the back of the line and follows the one in front of it. If none is free nearby, the same key stops the nearest follower. CTRL + SHIFT + H stops all of them. CTRL + J hands the whole line over to another player you are standing next to, and it follows them from then on. If they already have followers, it joins the back as long as the line does not get too long. Entering a following vehicle hands control back to you. The function cannot be triggered on foot. CTRL + H and CTRL + SHIFT + H are only the default: in case of a conflict, or if nothing happens, reassign the keys under Settings, Controls at the entry Trail Me.</en>
+            <fr>Vous êtes au volant et vous approchez du véhicule qui doit suivre. CTRL + H le met en route. Chaque véhicule supplémentaire se place en fin de file et suit celui qui le précède. Si aucun n'est libre à proximité, la même touche arrête le suiveur le plus proche. CTRL + MAJ + H les arrête tous. CTRL + J transmet toute la file à un joueur à côté duquel vous vous trouvez : elle le suit ensuite. S'il a déjà des suiveurs, elle se place derrière eux tant que la file ne devient pas trop longue. En montant dans un véhicule qui suit, vous reprenez les commandes. À pied, la fonction ne se déclenche pas. CTRL + H et CTRL + MAJ + H ne sont que les valeurs par défaut : en cas de conflit, ou si rien ne se passe, réattribuez les touches dans Paramètres, Commandes, entrée Sur ma trace.</fr>
         </text>
-        <text name="fm_help_rigTitle">
+        <text name="trailMe_help_rigTitle">
             <de>Anbaugeräte und Anhänger</de>
             <en>Implements and trailers</en>
             <fr>Outils et remorques</fr>
         </text>
-        <text name="fm_help_rig">
+        <text name="trailMe_help_rig">
             <de>Das Gespann bleibt, wie du es vorbereitet hast - nichts wird abgehängt, eingeklappt oder angehoben. Die Länge beider Gespanne zählt beim Abstand mit, der eingestellte Wert ist die Lücke zwischen Heck und Front.</de>
             <en>The combination stays as you prepared it - nothing is detached, folded or raised. The length of both combinations counts towards the distance, the configured value is the gap between rear and front end.</en>
             <fr>L'attelage reste tel que vous l'avez préparé : rien n'est dételé, replié ni relevé. La longueur des deux attelages compte dans la distance, la valeur réglée est l'espace entre l'arrière et l'avant.</fr>
         </text>
-        <text name="fm_help_driveTitle">
+        <text name="trailMe_help_driveTitle">
             <de>Wie gefahren wird</de>
             <en>How it drives</en>
             <fr>Comment il roule</fr>
         </text>
-        <text name="fm_help_drive">
-            <de>Das Fahrzeug fährt deine Spur nach statt der Luftlinie und hält dabei Abstand. Es fährt nur vorwärts und sucht sich keinen Weg um Hindernisse. Rangierst du zurück, wartet es, statt den Weg rückwärts mitzufahren. Macht du dein Licht an, macht es seins an. Kommt es nicht weiter oder geht ihm der Sprit aus, geht seine Rundumleuchte an und du bekommst eine Meldung. Fährst du ihm davon, meldet es sich, bevor der Abstand reißt. Bleibt es trotzdem stehen, endet das Folgen von selbst.</de>
-            <en>The vehicle follows your track instead of the direct line and keeps its distance. It only drives forwards and does not search a way around obstacles. When you shunt backwards it waits instead of retracing your way in reverse. Switch your lights on and it switches on its own. If it cannot get through, or runs low on fuel, its beacon comes on and you get a message. If you pull away from it, it says so before the gap breaks. If it still does not move, following ends on its own.</en>
-            <fr>Le véhicule refait votre trajet au lieu de couper tout droit et garde ses distances. Il roule uniquement en marche avant et ne contourne pas les obstacles. Lorsque vous manœuvrez en marche arrière, il attend au lieu de refaire le chemin à reculons. Allumez vos feux et il allume les siens. S'il n'avance plus ou manque de carburant, son gyrophare s'allume et vous recevez un message. Si vous le distancez, il vous prévient avant la rupture. S'il reste immobile, le suivi prend fin.</fr>
+        <text name="trailMe_help_drive">
+            <de>Das Fahrzeug fährt deine Spur nach statt der Luftlinie und hält dabei Abstand. Es fährt nur vorwärts. Steht ein Spieler oder ein fremdes Fahrzeug im Weg, bremst es und wartet, bis der Weg frei ist. Bäume und Gebäude erkennt es nicht und einen Weg darum herum sucht es nicht. Rangierst du zurück, wartet es und fährt danach nur den Weg, den du am Ende wirklich genommen hast. Machst du dein Licht an, macht es seins an. Kommt es nicht weiter oder geht ihm der Sprit aus, geht seine Rundumleuchte an und du bekommst eine Meldung. Fährst du ihm davon, meldet es sich, bevor der Abstand reißt. Bleibt es trotzdem stehen, endet das Folgen von selbst.</de>
+            <en>The vehicle follows your track instead of the direct line and keeps its distance. It only drives forwards. If a player or another vehicle is in the way, it brakes and waits until the way is clear. It does not recognise trees and buildings and does not look for a way around them. When you shunt backwards it waits and afterwards only takes the way you really took in the end. Switch your lights on and it switches on its own. If it cannot get through, or runs low on fuel, its beacon comes on and you get a message. If you pull away from it, it says so before the gap breaks. If it still does not move, following ends on its own.</en>
+            <fr>Le véhicule refait votre trajet au lieu de couper tout droit et garde ses distances. Il roule uniquement en marche avant. Si un joueur ou un autre véhicule se trouve sur son chemin, il freine et attend que la voie soit libre. Il ne reconnaît ni arbres ni bâtiments et ne cherche pas à les contourner. Lorsque vous manœuvrez en marche arrière, il attend, puis ne suit que le trajet que vous avez finalement pris. Allumez vos feux et il allume les siens. S'il n'avance plus ou manque de carburant, son gyrophare s'allume et vous recevez un message. Si vous le distancez, il vous prévient avant la rupture. S'il reste immobile, le suivi prend fin.</fr>
         </text>
-        <text name="fm_warnFest">
+        <text name="trailMe_msg_warnStuck">
             <de>Ein Fahrzeug hinter dir kommt nicht weiter.</de>
             <en>A vehicle behind you is stuck.</en>
             <fr>Un véhicule derrière vous est bloqué.</fr>
         </text>
 
-        <text name="fm_warnSprit">
+        <text name="trailMe_msg_warnFuel">
             <de>Einem Fahrzeug hinter dir geht der Sprit aus.</de>
             <en>A vehicle behind you is running out of fuel.</en>
             <fr>Un véhicule derrière vous va tomber en panne de carburant.</fr>
         </text>
-        <text name="fm_warnAbstand">
+        <text name="trailMe_msg_warnDistance">
             <de>Du fährst deinen Folgern davon.</de>
             <en>You are pulling away from your followers.</en>
             <fr>Vous distancez vos suiveurs.</fr>
         </text>
 
-        <text name="fm_m_abschnitt">
+        <text name="trailMe_section">
             <de>Spurfolger</de>
             <en>Trail Me</en>
             <fr>Sur ma trace</fr>
         </text>
-        <text name="fm_m_nurAdmin">
-            <de>Diese Einstellung darf nur der Administrator ändern.</de>
-            <en>Only the administrator may change this setting.</en>
-            <fr>Seul l'administrateur peut modifier ce réglage.</fr>
-        </text>
-        <text name="fm_m_nurAdminKurz">
+        <text name="trailMe_adminOnly">
             <de>nur Administrator</de>
             <en>administrator only</en>
             <fr>administrateur uniquement</fr>
         </text>
-        <text name="fm_m_aus">
+        <text name="trailMe_off">
             <de>Aus</de>
             <en>Off</en>
             <fr>Désactivé</fr>
         </text>
-        <text name="fm_m_an">
+        <text name="trailMe_on">
             <de>An</de>
             <en>On</en>
             <fr>Activé</fr>
         </text>
-        <text name="fm_m_auto">
+        <text name="trailMe_whenDark">
             <de>Bei Dunkelheit</de>
             <en>When dark</en>
             <fr>À la tombée du jour</fr>
         </text>
-        <text name="fm_m_wieVorn">
+        <text name="trailMe_likeLeader">
             <de>Wie vorne</de>
             <en>Same as the leader</en>
             <fr>Comme le véhicule de tête</fr>
         </text>
-        <text name="fm_m_immer">
+        <text name="trailMe_always">
             <de>Immer an</de>
             <en>Always on</en>
             <fr>Toujours allumé</fr>
         </text>
-        <text name="fm_m_amHud">
+        <text name="trailMe_topRight">
             <de>Oben rechts</de>
             <en>Top right</en>
             <fr>En haut à droite</fr>
         </text>
-        <text name="fm_m_frei">
+        <text name="trailMe_freePosition">
             <de>Freie Stelle</de>
             <en>Free position</en>
             <fr>Position libre</fr>
         </text>
 
-        <text name="fm_m_abstand">
+        <text name="trailMe_distance_title">
             <de>Abstand</de>
             <en>Distance</en>
             <fr>Distance</fr>
         </text>
-        <text name="fm_m_abstand_lang">
+        <text name="trailMe_distance_tooltip">
             <de>Lücke zwischen dem Heck des vorderen und der Front des folgenden Gespanns.</de>
             <en>Gap between the rear of the vehicle in front and the front of the one following.</en>
             <fr>Espace entre l'arrière de l'attelage de devant et l'avant de celui qui suit.</fr>
         </text>
-        <text name="fm_m_tempo">
+        <text name="trailMe_maxSpeed_title">
             <de>Höchstgeschwindigkeit</de>
             <en>Top speed</en>
             <fr>Vitesse maximale</fr>
         </text>
-        <text name="fm_m_tempo_lang">
+        <text name="trailMe_maxSpeed_tooltip">
             <de>Schneller fährt ein Folger nicht, auch wenn du selbst schneller unterwegs bist.</de>
             <en>A follower will not go faster than this, even if you do.</en>
             <fr>Un suiveur ne dépassera pas cette vitesse, même si vous allez plus vite.</fr>
         </text>
-        <text name="fm_m_fest">
+        <text name="trailMe_stuckTime_title">
             <de>Zeit bis zum Aufgeben</de>
             <en>Time before giving up</en>
             <fr>Délai avant abandon</fr>
         </text>
-        <text name="fm_m_fest_lang">
+        <text name="trailMe_stuckTime_tooltip">
             <de>So lange darf ein Folger feststecken, bevor das Folgen endet. Gewarnt wird nach sechs Sekunden - der Rest ist deine Zeit zum Rangieren.</de>
             <en>How long a follower may stay stuck before following ends. The warning comes after six seconds; the rest is your time to shunt.</en>
             <fr>Durée pendant laquelle un suiveur peut rester bloqué avant la fin du suivi. L’avertissement arrive au bout de six secondes ; le reste est votre temps pour manœuvrer.</fr>
         </text>
-        <text name="fm_m_leer">
+        <text name="trailMe_abandonTime_title">
             <de>Wartezeit ohne Fahrer</de>
             <en>Waiting time without a driver</en>
             <fr>Attente sans conducteur</fr>
         </text>
-        <text name="fm_m_leer_lang">
+        <text name="trailMe_abandonTime_tooltip">
             <de>So lange wartet die Reihe, wenn der Fahrer vorne das Spiel verlassen hat. Steigt er nur kurz aus, bleibt sie ohnehin stehen.</de>
             <en>How long the line waits once the driver in front has left the game. If they only step out briefly, it waits anyway.</en>
             <fr>Durée d'attente de la file lorsque le conducteur de tête a quitté la partie. S'il descend juste un instant, elle attend de toute façon.</fr>
         </text>
-        <text name="fm_m_folger">
+        <text name="trailMe_maxFollowers_title">
             <de>Fahrzeuge je Reihe</de>
             <en>Vehicles per line</en>
             <fr>Véhicules par file</fr>
         </text>
-        <text name="fm_m_folger_lang">
+        <text name="trailMe_maxFollowers_tooltip">
             <de>Mehr Fahrzeuge nimmt eine Reihe nicht auf.</de>
             <en>A line will not take more vehicles than this.</en>
             <fr>Une file n'acceptera pas plus de véhicules.</fr>
         </text>
-        <text name="fm_m_radius">
+        <text name="trailMe_searchRadius_title">
             <de>Suchradius</de>
             <en>Search radius</en>
             <fr>Rayon de recherche</fr>
         </text>
-        <text name="fm_m_radius_lang">
+        <text name="trailMe_searchRadius_tooltip">
             <de>So weit darf das Fahrzeug entfernt stehen, das du auf die Taste hin ansprechen willst.</de>
             <en>How far away a vehicle may stand and still be picked up when you press the key.</en>
             <fr>Distance maximale à laquelle un véhicule peut se trouver pour répondre à la touche.</fr>
         </text>
-        <text name="fm_m_reichweite">
+        <text name="trailMe_range_title">
             <de>Reichweite</de>
             <en>Range</en>
             <fr>Portée</fr>
         </text>
-        <text name="fm_m_reichweite_lang">
+        <text name="trailMe_range_tooltip">
             <de>Reißt der Abstand zum vorderen Fahrzeug weiter als das, endet das Folgen.</de>
             <en>If the gap to the vehicle in front grows larger than this, following ends.</en>
             <fr>Si l'écart avec le véhicule de devant dépasse cette valeur, le suivi prend fin.</fr>
         </text>
-        <text name="fm_m_licht">
+        <text name="trailMe_lights_title">
             <de>Licht</de>
             <en>Lights</en>
             <fr>Éclairage</fr>
         </text>
-        <text name="fm_m_licht_lang">
+        <text name="trailMe_lights_tooltip">
             <de>Ein Fahrzeug ohne Fahrer schaltet selbst kein Licht ein. "Wie vorne" koppelt es an deins, "bei Dunkelheit" an die Tageszeit.</de>
             <en>A vehicle without a driver will not switch on its lights. "Same as the leader" ties them to yours, "when dark" to the time of day.</en>
             <fr>Un véhicule sans conducteur n'allume pas ses feux. « Comme le véhicule de tête » les lie aux vôtres, « à la tombée du jour » à l'heure.</fr>
         </text>
-        <text name="fm_m_leuchte">
+        <text name="trailMe_beacon_title">
             <de>Rundumleuchte</de>
             <en>Beacon light</en>
             <fr>Gyrophare</fr>
         </text>
-        <text name="fm_m_leuchte_lang">
+        <text name="trailMe_beacon_tooltip">
             <de>Steckt ein Folger fest, geht die Leuchte in jedem Fall an - so findest du das Fahrzeug, das nicht weiterkommt.</de>
             <en>If a follower gets stuck the beacon comes on regardless, so you can spot the vehicle that is not getting through.</en>
             <fr>Si un suiveur se bloque, le gyrophare s'allume dans tous les cas : vous repérez ainsi le véhicule en difficulté.</fr>
         </text>
-        <text name="fm_m_hud">
+        <text name="trailMe_hudMode_title">
             <de>Anzeige der Folger</de>
             <en>Follower display</en>
             <fr>Affichage des suiveurs</fr>
         </text>
-        <text name="fm_m_hud_lang">
+        <text name="trailMe_hudMode_tooltip">
             <de>Die Zeile, die zeigt, wer dir folgt. Die freie Stelle stellst du mit fmSet hudX und hudY ein.</de>
             <en>The line showing who is following you. The free position is set with fmSet hudX and hudY.</en>
             <fr>La ligne indiquant qui vous suit. La position libre se règle avec fmSet hudX et hudY.</fr>
         </text>
-        <text name="fm_m_spur">
+        <text name="trailMe_showTrail_title">
             <de>Spur einzeichnen</de>
             <en>Show the track</en>
             <fr>Afficher le trajet</fr>
         </text>
-        <text name="fm_m_spur_lang">
-            <de>Zeichnet die Wegpunkte ins Bild. Gedacht für die Fehlersuche, wenn ein Fahrzeug seltsam fährt.</de>
-            <en>Draws the waypoints into the picture. Meant for tracking down why a vehicle drives oddly.</en>
-            <fr>Dessine les points de passage à l'écran. Utile pour comprendre pourquoi un véhicule roule bizarrement.</fr>
+        <text name="trailMe_showTrail_tooltip">
+            <de>Zeichnet den gefahrenen Weg ins Bild, im Multiplayer nur beim Gastgeber. Gedacht für die Fehlersuche, wenn ein Fahrzeug seltsam fährt.</de>
+            <en>Draws the recorded path into the picture, in multiplayer only for the host. Meant for tracking down why a vehicle drives oddly.</en>
+            <fr>Dessine le trajet enregistré à l'écran, en multijoueur seulement chez l'hôte. Utile pour comprendre pourquoi un véhicule roule bizarrement.</fr>
         </text>
 
-        <text name="fm_help_configTitle">
+        <text name="trailMe_help_configTitle">
             <de>Einstellungen</de>
             <en>Settings</en>
             <fr>Réglages</fr>
         </text>
-        <text name="fm_help_config">
+        <text name="trailMe_help_config">
             <de>Alle Einstellungen stehen im Spielmenü unter Einstellungen - Allgemein, ganz unten im Abschnitt Spurfolger: Abstand, Höchstgeschwindigkeit, Reichweite, Zeit bis zum Aufgeben, Licht und Rundumleuchte. Im Mehrspieler gelten sie für den ganzen Server, ändern darf sie dort nur der Administrator. Dieselben Werte liegen in modSettings/FS25_TrailMe/settings.xml; fmInfo zeigt sie alle, fmSet ändert einen, fmStopp hält alles an.</de>
             <en>All settings are in the game menu under Settings - General, at the bottom in the Trail Me section: distance, top speed, range, time before giving up, lights and beacon. In multiplayer they apply to the whole server and only the administrator may change them. The same values live in modSettings/FS25_TrailMe/settings.xml; fmInfo lists them all, fmSet changes one, fmStopp stops everything.</en>
             <fr>Tous les réglages se trouvent dans le menu du jeu, sous Réglages - Général, en bas dans la section Sur ma trace : distance, vitesse maximale, portée, délai avant abandon, éclairage et gyrophare. En multijoueur ils valent pour tout le serveur et seul l'administrateur peut les modifier. Les mêmes valeurs figurent dans modSettings/FS25_TrailMe/settings.xml ; fmInfo les affiche toutes, fmSet en modifie une, fmStopp arrête tout.</fr>
+        </text>
+        <text name="trailMe_msg_handoverFull">
+            <de>So viele Fahrzeuge passen nicht mehr an die Reihe des Mitspielers.</de>
+            <en>The other player's line has no room for that many vehicles.</en>
+            <fr>La file de l'autre joueur n'a plus assez de place pour ces véhicules.</fr>
+        </text>
+        <text name="trailMe_msg_notAllowed">
+            <de>Dein Hof hat keinen Zugriff auf dieses Fahrzeug.</de>
+            <en>Your farm has no access to this vehicle.</en>
+            <fr>Votre ferme n'a pas accès à ce véhicule.</fr>
+        </text>
+        <text name="trailMe_msg_notAvailable">
+            <de>Dieses Fahrzeug kann gerade nicht folgen.</de>
+            <en>This vehicle cannot follow right now.</en>
+            <fr>Ce véhicule ne peut pas suivre pour le moment.</fr>
+        </text>
+        <text name="trailMe_msg_tooFar">
+            <de>Das Fahrzeug steht zu weit weg.</de>
+            <en>The vehicle is too far away.</en>
+            <fr>Le véhicule est trop loin.</fr>
+        </text>
+        <text name="trailMe_msg_helperActive">
+            <de>In diesem Fahrzeug arbeitet gerade ein Helfer.</de>
+            <en>A helper is working with this vehicle.</en>
+            <fr>Un ouvrier travaille actuellement avec ce véhicule.</fr>
+        </text>
+        <text name="trailMe_msg_endHelper">
+            <de>Ein Helfer hat das Fahrzeug übernommen - Folgen beendet.</de>
+            <en>A helper has taken over the vehicle - following ended.</en>
+            <fr>Un ouvrier a repris le véhicule - suivi terminé.</fr>
+        </text>
+        <text name="trailMe_msg_lineClosed">
+            <de>Ein Fahrzeug der Reihe ist weg, die anderen rücken auf.</de>
+            <en>A vehicle of the line is gone, the others close up.</en>
+            <fr>Un véhicule de la file a disparu, les autres comblent le vide.</fr>
+        </text>
+        <text name="trailMe_msg_warnObstacle">
+            <de>Einem Fahrzeug hinter dir steht etwas im Weg.</de>
+            <en>Something is in the way of a vehicle behind you.</en>
+            <fr>Un obstacle bloque un véhicule derrière vous.</fr>
+        </text>
+        <text name="trailMe_brakeForObstacles_title">
+            <de>Vor Hindernissen bremsen</de>
+            <en>Brake for obstacles</en>
+            <fr>Freiner devant les obstacles</fr>
+        </text>
+        <text name="trailMe_brakeForObstacles_tooltip">
+            <de>Ein Folger hält an, wenn ein Spieler oder ein fremdes Fahrzeug auf seinem Weg steht, und fährt weiter, sobald der Weg frei ist.</de>
+            <en>A follower stops when a player or another vehicle is in its way and carries on as soon as the way is clear.</en>
+            <fr>Un suiveur s'arrête lorsqu'un joueur ou un autre véhicule se trouve sur son chemin et repart dès que la voie est libre.</fr>
         </text>
     </l10n>
 </modDesc>
